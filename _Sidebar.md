@@ -4,6 +4,7 @@
 * [MCS PAM](https://github.com/Microsoft/MIMDSC/wiki/MCS-PAM)
 * [DSC Resources](https://github.com/Microsoft/MIMDSC/wiki/DSC-Resources)
    * MIM Sync
+      * [MimSyncExportAttributeFlowRule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncExportAttributeFlowRule)
       * [MimSyncFilterRule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncFilterRule)
    * MIM Service
       * Coming Soon to a repo near you!
