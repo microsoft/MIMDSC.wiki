@@ -25,8 +25,8 @@ This solution includes four architectures, Tiny, Small, Medium and Large. Each a
 |------------|--|--|--------------|------
 |Tiny|MIM Installed on the Domain Controller|None|2 (1.Corp Domain; 2.Priv Domain)|![Tiny Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/TinyDesign.jpg)
 |Small|MIM on its own server|None|3 (1.Corp Domain; 2.Priv Domain; 3. MIM)|![Small Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/SmallDesign.jpg)
-|Medium|MIM on different servers for Web\App\DB|None|3(1.Corp Domain; 2.Priv Domain; 3.MIM DB; 4.MIM App) |![Medium Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/MediumDesign.jpg)
-|Large|MIM on different servers for Web\App\DB|Load balanced Web, Active\Passive Sync, Clustered DB|6 (1.Corp Domain; 2.Priv Domain; 3.MIM DB; 4.MIM App; 5.MIM Web|![Large Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/LargeDesign.jpg)
+|Medium|MIM on different servers for Web\App\DB|None|4(1.Corp Domain; 2.Priv Domain; 3.MIM DB; 4.MIM App) |![Medium Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/MediumDesign.jpg)
+|Large|MIM on different servers for Web\App\DB|Load balanced Web, Active\Passive Sync, Clustered DB|5 (1.Corp Domain; 2.Priv Domain; 3.MIM DB; 4.MIM App; 5.MIM Web|![Large Design](https://github.com/Microsoft/MIMDSC/blob/master/Graphics/LargeDesign.jpg)
 
 # Azure Integration
 The MCS PAM solution leverages Azure as a baseline for deploying the solution. This section describes the Azure IAAS and PAAS integrations. Customers who deploy this soultion should have a basic understanding of these components.
