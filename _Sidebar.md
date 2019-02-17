@@ -2,7 +2,7 @@
 * [Home](https://github.com/Microsoft/MIMDSC/wiki)
 * [FAQ](https://github.com/Microsoft/MIMDSC/wiki/FAQ)
 * [MIM Sync DSC Approach](https://github.com/Microsoft/MIMDSC/wiki/MIM-Sync-DSC-Approach)
-* [Generating DSC Configurations](https://github.com/Microsoft/MIMDSC/wiki/Generating-DSC-Configuration-for-MIM)
+* [Generating DSC Configs](https://github.com/Microsoft/MIMDSC/wiki/Generating-DSC-Configuration-for-MIM)
 * MIM Sync DSC Resources
   * [Export Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncExportAttributeFlowRule)
   * [Filter Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncFilterRule)
