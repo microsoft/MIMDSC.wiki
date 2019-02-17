@@ -1,6 +1,6 @@
 Simple DSC configurations can conceivably be authored by hand or by copy snippets from elsewhere.
 
-MIM DSC configurations will probably never be authored by hand because even simple deployments contain too many configurations when you take into account all of the object types that can be managed:
+MIM DSC configurations will probably never be authored by hand because even simple deployments contain too many configuration items when you take into account all of the object types that can be managed:
 * **Synchronization Service** (run profile, filter rules, join rules, projection rules, import flow rules, export flow rules, metaverse schema, management agent schema, metaverse precedence rules)
 * **Service and Portal** (object type, attribute type, set, workflow definition, management policy rule, email template, rcdc, portal customization, search scope)
 
