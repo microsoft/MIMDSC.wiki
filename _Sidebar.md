@@ -7,6 +7,7 @@
   * [Export Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncExportAttributeFlowRule)
   * [Filter Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncFilterRule)
   * [Import Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributeFlowRule) 
+  * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
 * MIM Service DSC Resources
   * Coming Soon!
 * MIM CM DSC Resources
