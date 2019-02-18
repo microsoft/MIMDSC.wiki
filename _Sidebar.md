@@ -10,6 +10,7 @@
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
   * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
   * [MV Options](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVOptions)
+  * [MV Deletion Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVDeletionRule)
 * MIM Service DSC Resources
   * Coming Soon!
 * MIM CM DSC Resources
