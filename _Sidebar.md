@@ -9,6 +9,7 @@
   * [Import Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributeFlowRule) 
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
   * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
+  * [MV Options](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVOptions)
 * MIM Service DSC Resources
   * Coming Soon!
 * MIM CM DSC Resources
