@@ -10,6 +10,7 @@
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
   * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
   * [MA Data](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMaData)
+  * [MV Object Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVObjectType)
   * [MV Options](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVOptions)
   * [MV Deletion Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVDeletionRule)
 * MIM Service DSC Resources
