@@ -8,6 +8,7 @@
   * [Filter Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncFilterRule)
   * [Import Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributeFlowRule) 
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
+  * [Run Profile](https://github.com/Microsoft/MIMDSC/wiki/MimSyncRunProfile)
   * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
   * [MA Data](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMaData)
   * [MV Attribute Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVAttributeType)
