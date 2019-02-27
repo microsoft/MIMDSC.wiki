@@ -7,14 +7,15 @@
   * [Export Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncExportAttributeFlowRule)
   * [Filter Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncFilterRule)
   * [Import Flow Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributeFlowRule) 
+  * [Import Flow Precedence](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributePrecedence)
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
-  * [Run Profile](https://github.com/Microsoft/MIMDSC/wiki/MimSyncRunProfile)
-  * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
   * [MA Data](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMaData)
   * [MV Attribute Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVAttributeType)
+  * [MV Deletion Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVDeletionRule)
   * [MV Object Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVObjectType)
   * [MV Options](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVOptions)
-  * [MV Deletion Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVDeletionRule)
+  * [Projection Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncProjectionRule)
+  * [Run Profile](https://github.com/Microsoft/MIMDSC/wiki/MimSyncRunProfile)
 * MIM Service DSC Resources
   * Coming Soon!
 * MIM CM DSC Resources
