@@ -10,6 +10,7 @@
   * [Import Flow Precedence](https://github.com/Microsoft/MIMDSC/wiki/MimSyncImportAttributePrecedence)
   * [Join Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncJoinRule)
   * [MA Data](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMaData)
+  * [MA Partition Data](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMAPartitionData)
   * [MV Attribute Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVAttributeType)
   * [MV Deletion Rule](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVDeletionRule)
   * [MV Object Type](https://github.com/Microsoft/MIMDSC/wiki/MimSyncMVObjectType)
